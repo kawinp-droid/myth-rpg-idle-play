@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#2b1d3f" />
+    <title>อสูรข้ามยุค</title>
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" type="image/png" href="icons/icon-192.png" />
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="อสูรข้ามยุค" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Mitr:wght@400;500;600&display=swap" rel="stylesheet" />
+    <script type="module" crossorigin src="./assets/index-C2tDo_1W.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DXejzcAM.css">
+  </head>
+  <body>
+    <div id="loading">
+      <div class="ld-bg" style="background-image: url(art/bg-ancient.jpg)"></div>
+      <div class="ld-main">
+        <img class="ld-art" src="art/e-yak.webp" alt="" />
+        <h1 class="ld-title">อสูรข้ามยุค</h1>
+        <div class="ld-track"><i id="ld-bar"></i></div>
+        <b id="ld-pct">0%</b>
+        <p class="ld-tap">แตะเพื่อเริ่ม</p>
+        <p id="ld-tip" class="ld-tip"></p>
+        <div class="ld-stale">
+          <p>มีเวอร์ชันใหม่ของเกมแล้ว<br />กรุณารีเฟรชหน้าเว็บก่อนเล่นต่อ</p>
+          <button id="ld-reload" class="ld-reload">รีเฟรช</button>
+        </div>
+      </div>
+      <span id="ld-ver" class="ld-ver"></span>
+    </div>
+    <div id="app">
+      <header id="topbar">
+        <span class="lvbox"><b class="lv-badge">Lv.<span id="lv">1</span></b><span class="xpbar"><i id="xp"></i></span></span>
+        <span class="res"><i class="res-ico" data-ico="coin"></i><b id="coins">0</b></span>
+        <span class="res power"><i class="res-ico" data-ico="power"></i><b id="power">0</b></span>
+        <span class="spacer"></span>
+        <button id="btn-account" class="round" aria-label="บัญชี" data-ico="account"></button>
+        <button id="btn-sound" class="round" aria-label="ตั้งค่าเสียง"></button>
+      </header>
+      <div id="game">
+        <div id="boss-retry" hidden><button id="btn-boss" class="btn red pulse"><i data-ico="power"></i>สู้บอสอีกครั้ง</button></div>
+      </div>
+      <div id="skillbar">
+        <div id="skills"></div>
+        <button id="btn-skill-auto" class="skill-auto">ออโต้</button>
+      </div>
+      <div id="actionbar">
+        <button id="btn-chest-up" class="chest-up" aria-label="อัปเลเวลหีบ"></button>
+        <button id="btn-chest" class="chest-btn" aria-label="เปิดหีบ">
+          <span class="chest-lid"></span>
+          <span class="chest-glow"></span>
+          <span class="chest-plate"><i class="chest-lock" data-ico="lock"></i><span class="chest-label">เปิดหีบ</span></span>
+          <b id="chest-n">0</b>
+          <span id="chest-hint" class="chest-hint" hidden>แตะเปิดหีบ!</span>
+        </button>
+        <button id="btn-auto" class="auto-btn">AUTO</button>
+      </div>
+      <main id="panel"></main>
+      <nav id="tabs">
+        <button data-tab="hero"><span class="t-ico" data-ico="hero"></span>ฮีโร่</button>
+        <button data-tab="train"><span class="t-ico" data-ico="up"></span>อัปเกรด<span class="t-lock"></span></button>
+        <button data-tab="dungeon"><span class="t-ico" data-ico="dungeon"></span>ดันเจี้ยน<i id="tab-dungeon-n"></i><span class="t-lock"></span></button>
+        <button data-tab="arena"><span class="t-ico" data-ico="power"></span>ประลอง<span class="t-lock"></span></button>
+        <button data-tab="skills"><span class="t-ico" data-ico="thunder"></span>สุ่มสกิล<span class="t-lock"></span></button>
+      </nav>
+    </div>
+    <div id="modal" hidden></div>
+    <div id="guide" hidden></div>
+    <div id="toast"></div>
+  </body>
+</html>
